@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Contribution guide|Contribution-guide]]
-  # [[High level design|High-level-design]]
+  * [[High level design|High-level-design]]
   * [[Testing GUI|Testing-GUI]]
   * [[Debug information|Debug-information]]
   * [[Game events and operations|Events-and-operations]]
