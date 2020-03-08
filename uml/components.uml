@@ -1,0 +1,31 @@
+@startuml
+cloud {
+  [Albion server]
+}
+
+[Albion server] -> [PacketSniffer] : UDP Packet
+[Albion server] -> [Game Client] : UDP Packet
+[Albion server] -[hidden]-> Backend
+
+package Backend {
+    
+note right of [Translate]
+  based on game state
+end note
+
+    [PacketSniffer] -> [PhotonDecode] : <raw message>
+    [PhotonDecode] -> [Translate] :  <Game Message>
+    [Translate] ->  [Publish] : <Game Event>
+}
+
+Backend -[hidden]-> Application
+
+Backend <- Application: subscribe for <Game Event>s
+
+
+package Application {
+    [GUI]
+    [Stats]
+}
+
+@enduml
