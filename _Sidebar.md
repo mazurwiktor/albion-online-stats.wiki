@@ -1,3 +1,5 @@
 * [[Home|Home]]
 * [[Contribution guide|Contribution-guide]]
+  * [[Testing GUI|Testing-GUI]]
+  * [[Debug information|Debug-information]]
   * [[Game events and operations|Events-and-operations]]
